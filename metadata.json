@@ -1,0 +1,6 @@
+{
+  "name": "SIMAD Offline - Sistem Informasi Madrasah",
+  "description": "Aplikasi desktop offline berbasis HTML untuk pengelolaan Data Sekolah, Data Siswa, dan Data Guru Madrasah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
